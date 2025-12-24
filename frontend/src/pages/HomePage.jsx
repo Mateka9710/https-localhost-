@@ -9,6 +9,7 @@ import DetailModal from '../components/DetailModal';
 import GlobalChat from '../components/GlobalChat';
 import ProfileSelector from '../components/ProfileSelector';
 import AuthScreen from '../components/AuthScreen';
+import Snowflakes from '../components/Snowflakes';
 import { episodes, yugiohSeries } from '../data/mockData';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
